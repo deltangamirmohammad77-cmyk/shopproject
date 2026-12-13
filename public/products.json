@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "گوشی موبایل نوا X12",
+    "category": "mobile",
+    "brand": "Nova",
+    "price": 18500000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/seed/nova-x12/500/500",
+    "description": "نمایشگر ۶.۵ اینچی آمولد، دوربین سه‌گانه ۵۰ مگاپیکسل و باتری ۵۰۰۰ میلی‌آمپر."
+  },
+  {
+    "id": 2,
+    "name": "گوشی موبایل اوربیت S",
+    "category": "mobile",
+    "brand": "Orbit",
+    "price": 24900000,
+    "rating": 4.8,
+    "image": "https://picsum.photos/seed/orbit-s/500/500",
+    "description": "پردازنده هشت‌هسته‌ای، شارژ سریع ۶۵ وات و بدنه ضدآب."
+  },
+  {
+    "id": 3,
+    "name": "لپ‌تاپ کوانتوم ۱۴",
+    "category": "laptop",
+    "brand": "Quantum",
+    "price": 42500000,
+    "rating": 4.5,
+    "image": "https://picsum.photos/seed/quantum-14/500/500",
+    "description": "پردازنده نسل جدید، ۱۶ گیگابایت رم و حافظه SSD یک ترابایت."
+  },
+  {
+    "id": 4,
+    "name": "لپ‌تاپ ایگل پرو",
+    "category": "laptop",
+    "brand": "Eagle",
+    "price": 55900000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/seed/eagle-pro/500/500",
+    "description": "طراحی سبک، صفحه‌نمایش ۲K و گرافیک اختصاصی برای طراحان."
+  },
+  {
+    "id": 5,
+    "name": "هدفون بی‌سیم سونیک",
+    "category": "audio",
+    "brand": "Sonic",
+    "price": 3200000,
+    "rating": 4.4,
+    "image": "https://picsum.photos/seed/sonic-headphone/500/500",
+    "description": "حذف نویز فعال و ۳۰ ساعت پخش موسیقی با یک بار شارژ."
+  },
+  {
+    "id": 6,
+    "name": "اسپیکر قابل حمل بوم",
+    "category": "audio",
+    "brand": "Boom",
+    "price": 2450000,
+    "rating": 4.3,
+    "image": "https://picsum.photos/seed/boom-speaker/500/500",
+    "description": "صدای استریو قدرتمند و مقاومت در برابر آب و گردوغبار."
+  },
+  {
+    "id": 7,
+    "name": "ساعت هوشمند پالس",
+    "category": "wearable",
+    "brand": "Pulse",
+    "price": 5600000,
+    "rating": 4.5,
+    "image": "https://picsum.photos/seed/pulse-watch/500/500",
+    "description": "پایش ضربان قلب، خواب و تمرین با باتری هفت‌روزه."
+  },
+  {
+    "id": 8,
+    "name": "دستبند تناسب اندام فیت‌بند",
+    "category": "wearable",
+    "brand": "FitBand",
+    "price": 1350000,
+    "rating": 4.1,
+    "image": "https://picsum.photos/seed/fitband/500/500",
+    "description": "شمارشگر قدم، ضدآب و نمایشگر لمسی رنگی."
+  },
+  {
+    "id": 9,
+    "name": "پاوربانک ۲۰۰۰۰ ولت‌مکس",
+    "category": "accessory",
+    "brand": "VoltMax",
+    "price": 980000,
+    "rating": 4.2,
+    "image": "https://picsum.photos/seed/voltmax-powerbank/500/500",
+    "description": "ظرفیت ۲۰۰۰۰ میلی‌آمپر با دو خروجی شارژ سریع."
+  },
+  {
+    "id": 10,
+    "name": "کیبورد مکانیکی تایپکس",
+    "category": "accessory",
+    "brand": "TypeX",
+    "price": 4100000,
+    "rating": 4.6,
+    "image": "https://picsum.photos/seed/typex-keyboard/500/500",
+    "description": "سوییچ مکانیکی، نور پس‌زمینه RGB و اتصال بی‌سیم."
+  },
+  {
+    "id": 11,
+    "name": "تبلت گرید ۱۱",
+    "category": "digital",
+    "brand": "Grid",
+    "price": 21500000,
+    "rating": 4.4,
+    "image": "https://picsum.photos/seed/grid-tablet/500/500",
+    "description": "نمایشگر ۱۱ اینچی، قلم هوشمند و باتری دو روزه."
+  },
+  {
+    "id": 12,
+    "name": "دوربین دیجیتال لنزکو",
+    "category": "digital",
+    "brand": "Lensco",
+    "price": 33900000,
+    "rating": 4.7,
+    "image": "https://picsum.photos/seed/lensco-camera/500/500",
+    "description": "سنسور ۲۴ مگاپیکسل و فیلم‌برداری ۴K با لرزش‌گیر."
+  }
+]
